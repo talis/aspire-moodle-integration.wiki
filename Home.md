@@ -1,4 +1,5 @@
 Welcome to the aspire-moodle-integration wiki!
 
-* [Setting up a dev environment](dev-env-setup)
+
+* [Docker environment](Docker-Development-Setup)
 * [Running Tests](running-tests)
