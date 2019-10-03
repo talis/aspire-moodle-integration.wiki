@@ -22,7 +22,7 @@ Steps:
     export MOODLE_DOCKER_DB=pgsql
     
     # You might prefer absolute path, but this worked.
-    export MOODLE_DOCKER_WWW_ROOT=../moodle
+    export MOODLE_DOCKER_WWWROOT=../moodle
     
     # copy a config template to the moodle root
     cp config.docker-template.php $MOODLE_DOCKER_WWWROOT/config.php
