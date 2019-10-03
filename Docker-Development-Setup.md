@@ -31,7 +31,7 @@ Steps:
     bin/moodle-docker-compose up -d
 
     # this will save you having to do a gui based install when you go the the local website for moodle
-    bin/moodle-docker-compose\ 
+    bin/moodle-docker-compose\
      exec webserver php admin/cli/install_database.php\
      --agree-license\
      --fullname="Docker moodle"\
